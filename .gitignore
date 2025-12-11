@@ -1,0 +1,57 @@
+# -----------------------------------------
+# Python
+# -----------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# -----------------------------------------
+# Poetry
+# -----------------------------------------
+.venv/
+poetry.lock
+
+# Cache
+.pytest_cache/
+.cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# -----------------------------------------
+# Project configs
+# -----------------------------------------
+.env
+.env.*
+!*.env.template
+*.sqlite3
+*.db
+
+# -----------------------------------------
+# IDE / Editor
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+.history/
+
+# -----------------------------------------
+# OS files
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux / general
+*~
+*.swp
+*.swo
